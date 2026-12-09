@@ -9,3 +9,5 @@ spec:
     - ReadWriteOnce 
   persistentVolumeReclaimPolicy: Retain 
   storageClassName: manual
+  local:
+  path: /mnt/mongo-data
