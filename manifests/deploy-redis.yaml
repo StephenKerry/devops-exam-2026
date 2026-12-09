@@ -11,3 +11,9 @@ spec:
     metadata:
       labels:
         app: redis-pod
+    spec:
+      containers:
+      - image: redis:latest
+        name: redis
+        ports:
+        - containerPort: 6379
