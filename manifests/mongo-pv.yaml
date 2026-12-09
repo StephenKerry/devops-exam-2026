@@ -6,4 +6,5 @@ spec:
   capacity:
     storage: 1Gi
   accessModes:
-    - ReadWriteOnce
+    - ReadWriteOnce 
+  persistentVolumeReclaimPolicy: Retain
