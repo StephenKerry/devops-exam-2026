@@ -8,3 +8,8 @@ spec:
   selector:
     matchLabels:
       app: mongo-pod
+  template:
+    metadata:
+      labels:
+        app: mongo-pod
+    spec:
