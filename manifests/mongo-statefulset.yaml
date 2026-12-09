@@ -13,3 +13,7 @@ spec:
       labels:
         app: mongo-pod
     spec:
+    affinity:
+        nodeAffinity:
+          requiredDuringSchedulingIgnoredDuringExecution:
+           
