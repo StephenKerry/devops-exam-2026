@@ -2,12 +2,13 @@ kind: Cluster
 apiVersion: kind.x-k8s.io/v1alpha4
 nodes:
   - role: control-plane
-
-
+  
   - role: worker
-labels:
+    labels:
       mongo-data: "true"
-      
-      
 
-  - role: worker
+      
+    extraMounts:
+      - hostPath: /workspaces/mongo-data
+        containerPath: /mnt/mongo-data
+ 
