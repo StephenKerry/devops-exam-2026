@@ -7,8 +7,10 @@ nodes:
     labels:
       mongo-data: "true"
 
-      
+
     extraMounts:
       - hostPath: /workspaces/mongo-data
         containerPath: /mnt/mongo-data
+
+         - role: worker 
  
