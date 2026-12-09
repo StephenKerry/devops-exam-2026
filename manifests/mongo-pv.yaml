@@ -11,3 +11,10 @@ spec:
   storageClassName: manual
   local:
   path: /mnt/mongo-data
+  nodeAffinity:
+    required:
+      nodeSelectorTerms:
+        - matchExpressions:
+            - key: mongo-data
+              operator: In
+              values: ["true"]
