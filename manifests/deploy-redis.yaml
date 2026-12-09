@@ -7,4 +7,7 @@ spec:
   selector:
     matchLabels:
       app: redis-pod
-  
+  template:
+    metadata:
+      labels:
+        app: redis-pod
