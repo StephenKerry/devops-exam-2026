@@ -11,3 +11,9 @@ spec:
     metadata:
       labels:
         app: api-pod
+        spec:
+    containers:
+      - image: doconnor/rust-api:1.0-amd64
+        name: api
+        ports:
+        - containerPort: 9000
