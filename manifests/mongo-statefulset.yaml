@@ -20,4 +20,4 @@ spec:
               - matchExpressions:
                   - key: mongo-data
                     operator: In
-                    
+                    values: ["true"]
