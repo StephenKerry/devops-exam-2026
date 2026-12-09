@@ -7,4 +7,6 @@ spec:
   volumeName: mongo-pv
   accessModes:
     - ReadWriteOnce
-  
+  resources:
+    requests:
+      storage: 1Gi
