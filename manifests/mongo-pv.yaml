@@ -10,7 +10,7 @@ spec:
   persistentVolumeReclaimPolicy: Retain 
   storageClassName: manual
   local:
-  path: /mnt/mongo-data
+    path: /mnt/mongo-data
   nodeAffinity:
     required:
       nodeSelectorTerms:
