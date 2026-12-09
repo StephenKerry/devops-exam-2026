@@ -21,4 +21,13 @@ spec:
                   - key: mongo-data
                     operator: In
                     values: ["true"]
-    
+    containers:
+      - image: mongo:7.0.35
+        name: mongo
+        env:
+        - name: MONGO_INITDB_ROOT_USERNAME
+          value: "admin"
+        - name: MONGO_INITDB_ROOT_PASSWORD
+          value: "secret"
+        ports:
+        - containerPort: 27017 
